@@ -1,0 +1,23 @@
+# Executables
+*.exe
+*.out
+
+# Object Files
+*.o
+*.obj
+
+# Build Folders
+build/
+bin/
+
+# Visual Studio
+.vs/
+
+# VS Code
+.vscode/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
